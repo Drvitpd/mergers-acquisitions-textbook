@@ -2,7 +2,7 @@
 
 Mergers and Acquisitions (M&A)
 
-ดร.วิทยา อรุณศิริเพ็ชร อาจารย์พงษ์ธร ดวงปัญญา และอาจารย์วิไล วัชรชัยสิริกุล (Dr.VIT & PD)
+ดร.วิทยา อรุณศิริเพ็ชร อาจารย์พงษ์ธร ดวงปัญญา และอาจารย์วิไล วัชรชัยสิริกุล (Dr.VIT & PD | TaxBiz Clear)
 
 เว็บ · https://drvitpd.github.io/mergers-acquisitions-textbook/
 
